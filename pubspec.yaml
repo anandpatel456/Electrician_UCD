@@ -1,0 +1,31 @@
+name: electric_pro
+description: A Flutter project for login/signup UI
+
+publish_to: 'none' # Remove this if you want to publish on pub.dev later
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.5.0
+  firebase_auth: ^5.3.1
+
+  # Add any extra packages you want here
+  # Example:
+  # provider: ^6.0.5
+  # firebase_auth: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/electrician.jpg
